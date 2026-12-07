@@ -3,7 +3,7 @@
 Summary: Cinnamon session manager
 Name:    cinnamon-session
 Version: 6.8.0
-Release: 2
+Release: 3
 URL:     https://github.com/linuxmint/cinnamon-session/
 Source0: https://github.com/linuxmint/cinnamon-session/archive/%{version}/%{name}-%{version}.tar.gz
 License: GPLv2+ and LGPLv2+
